@@ -1,0 +1,295 @@
+title	Lumen Jardim Europa · Residências de alto padrão em São Paulo
+@meta	Lumen Jardim Europa: torre única com 46 residências de 180 m², 240 m² e coberturas de 420 m², entre as árvores do Jardim Europa, em São Paulo. Agende sua visita ao decorado.
+@meta	Lumen Jardim Europa · Arvo Incorporadora
+@meta	Viver entre as árvores, no coração do Jardim Europa.
+a	Pular para o conteúdo
+@aria-label	Lumen Jardim Europa, voltar ao início
+span	Lumen
+span	Jardim Europa
+@aria-label	Principal
+a	Conceito
+a	Plantas
+a	Lazer
+a	Localização
+a	Ficha técnica
+span	Agendar visita
+span	Abrir menu
+@aria-label	Menu
+span	Fechar menu
+@aria-label	Menu principal
+span	Decorado
+span	Rua Exemplo, 000 · Jardim Europa · São Paulo – SP
+span	Todos os dias, das 10h às 19h, com hora marcada
+p	Lançamento
+span	Lumen Jardim Europa
+span	L
+span	u
+span	m
+span	e
+span	n
+p	Torre única com 46 residências entre as copas das árvores. 180 m², 240 m² e coberturas de 420 m².
+span	Agendar visita ao decorado
+span	Ver plantas
+li	24 pavimentos
+li	2 residências por andar
+li	Entrega prevista dez/2028
+span	Role
+h2	Viver entre as
+em	árvores
+@alt	Fachada da torre ao entardecer, com varandas ajardinadas, entre as copas das árvores (perspectiva ilustrativa)
+figcaption	Fachada
+figcaption	perspectiva ilustrativa
+p	Uma torre única, recuada no terreno de 3.800 m², deixa o chão para as árvores: 65% da área é jardim, com espécies da Mata Atlântica.
+p	As varandas recebem jardins, a luz natural entra pelos quatro lados e cada andar abriga apenas dois apartamentos. A privacidade de uma casa, com a vista de uma torre.
+span	Conhecer o projeto
+@alt	Suíte master com janela do piso ao teto voltada para as árvores (perspectiva ilustrativa)
+figcaption	Suíte master
+span	residências
+span	pavimentos
+span	de área ajardinada
+@alt	Living com janelas do piso ao teto abertas para as copas das árvores, sofá verde e piso de travertino (perspectiva ilustrativa)
+p	Cada residência com vista para as
+em	copas
+p	Living
+p	240 m²
+h2	Três formas de
+em	morar
+p	Do apartamento de 180 m² à cobertura duplex de 420 m², plantas generosas voltadas para as copas do Jardim Europa. Escolha uma e percorra os ambientes.
+@aria-label	Tipologias
+button	180 m²
+button	Cobertura 420 m²
+@aria-label	180 m². Ver a próxima tipologia, 240 m²
+small	m²
+span	Ver
+h3	Residência
+em	Ipê
+p	1º ao 22º andar · face leste
+em	Jequitibá
+p	1º ao 22º andar · face norte
+h3	Cobertura
+em	Dossel
+p	23º e 24º andares · duplex
+p	Explore os ambientes
+@aria-label	Pavimento da cobertura
+button	Inferior
+button	Superior
+@aria-label	Planta ilustrativa da tipologia selecionada
+@aria-label	Planta do apartamento de 180 m², pavimento tipo
+@aria-label	Living e jantar, 52 m²
+@aria-label	Varanda, 28 m²
+@aria-label	Cozinha e copa, 18 m²
+@aria-label	Suíte master, 30 m²
+@aria-label	Suíte 2, 16 m²
+@aria-label	Suíte 3, 15 m²
+@aria-label	Home office, 9 m²
+@aria-label	Lavabo, 3 m²
+@aria-label	Serviço, 9 m²
+@aria-label	Planta do apartamento de 240 m², pavimento tipo
+@aria-label	Living e jantar, 64 m²
+@aria-label	Varanda, 42 m²
+@aria-label	Cozinha, 20 m²
+@aria-label	Suíte master, 38 m²
+@aria-label	Suíte 2, 17 m²
+@aria-label	Suíte 3, 16 m²
+@aria-label	Suíte 4, 15 m²
+@aria-label	Sala íntima, 14 m²
+@aria-label	Lavabo, 4 m²
+@aria-label	Serviço, 10 m²
+@aria-label	Planta da cobertura duplex de 420 m², pavimento inferior
+@aria-label	Living com pé-direito duplo, 64 m²
+@aria-label	Jantar, 35 m²
+@aria-label	Hall da escada, 14 m²
+@aria-label	Suíte 4, 16 m²
+@aria-label	Planta da cobertura duplex de 420 m², pavimento superior
+@aria-label	Terraço com piscina, 120 m²
+@aria-label	Suíte master, 50 m²
+@aria-label	Mezanino e escada, 14 m²
+@aria-label	Ambientes · planta do apartamento de 180 m², pavimento tipo
+span	Living e jantar
+span	52 m²
+span	Varanda
+span	28 m²
+span	Cozinha e copa
+span	18 m²
+span	30 m²
+span	Suíte 2
+span	16 m²
+span	Suíte 3
+span	15 m²
+span	Home office
+span	9 m²
+span	Lavabo
+span	3 m²
+span	Serviço
+@aria-label	Ambientes · planta do apartamento de 240 m², pavimento tipo
+span	64 m²
+span	42 m²
+span	Cozinha
+span	20 m²
+span	38 m²
+span	17 m²
+span	Suíte 4
+span	Sala íntima
+span	14 m²
+span	4 m²
+span	10 m²
+@aria-label	Ambientes · planta da cobertura duplex de 420 m², pavimento inferior
+span	Living com pé-direito duplo
+span	Jantar
+span	35 m²
+span	Hall da escada
+@aria-label	Ambientes · planta da cobertura duplex de 420 m², pavimento superior
+span	Terraço com piscina
+span	120 m²
+span	50 m²
+span	Mezanino e escada
+p	Living e jantar integrados, abertos para a varanda. Cozinha com copa, home office e três suítes voltadas para as copas das árvores.
+dt	Suítes
+dt	Vagas
+dt	Diferenciais
+dd	Cozinha com copa e home office
+p	Living com 9 m de frente para a varanda de 42 m² e uma sala íntima entre as quatro suítes. Na master, closet duplo.
+dd	Closet duplo e sala íntima
+p	Dois pavimentos. Embaixo, o living com pé-direito duplo; em cima, a suíte master e um terraço de 120 m² com piscina privativa.
+dt	Terraço
+dd	Piscina privativa e pé-direito duplo
+span	Receber plantas completas
+p	Metragem privativa aproximada. Planta ilustrativa, sujeita a alterações.
+h2	O clube fica
+em	em casa
+p	No térreo e na cobertura, áreas comuns desenhadas pela Casa Ateliê, o mesmo estúdio dos interiores: pedra, madeira, luz natural e jardim.
+span	Role para percorrer
+span	Deslize para o lado
+@aria-label	Áreas comuns do Lumen
+@alt	Lobby de pé-direito duplo revestido de madeira, com claraboia e uma árvore junto ao pano de vidro
+span	Perspectiva ilustrativa
+h3	Lobby de pé-direito duplo
+p	Claraboia, uma árvore no centro e a luz do dia como recepção.
+@alt	Piscina de borda infinita na cobertura, com espreguiçadeiras, oliveiras e a cidade ao entardecer
+h3	Piscina na cobertura
+p	Borda infinita sobre as copas, com a cidade inteira no horizonte.
+@alt	Spa com piscina coberta de raia em pedra verde, paredes de travertino e luz zenital
+h3	Spa com raia coberta
+p	Raia aquecida sob luz zenital, sauna e sala de descanso.
+@alt	Terraço gourmet com mesa longa de madeira, luminárias pendentes e vista para as árvores e a cidade
+h3	Terraço gourmet
+p	Uma mesa longa para receber ao entardecer, com cozinha completa.
+p	Também no Lumen
+h3	E mais sete ambientes, com o mesmo
+em	cuidado
+li	Fitness com vista
+li	Salão de festas
+li	Brinquedoteca
+li	Sala de massagem
+li	Pet place
+li	Bicicletário
+li	Adega climatizada
+span	Conhecer as áreas comuns
+@aria-label	Área anterior
+@aria-label	Próxima área
+h2	O melhor do Jardim Europa a
+em	poucos passos
+p	Ruas arborizadas e silenciosas, casas entre jardins e, a poucos minutos, a cultura, as compras e o maior parque da cidade.
+p	Destaca o trajeto no mapa ilustrativo.
+@aria-label	Tempos aproximados a partir do Lumen
+small	min
+span	MIS – Museu da Imagem e do Som
+span	5 minutos
+span	a pé
+span	Rua Oscar Freire
+span	8 minutos
+span	Clube Pinheiros
+span	6 minutos
+span	de carro
+span	Shopping Iguatemi
+span	7 minutos
+span	Av. Brigadeiro Faria Lima
+span	Parque do Ibirapuera
+span	10 minutos
+figcaption	Mapa ilustrativo. Tempos aproximados, sujeitos a trânsito.
+@alt	Vista aérea do Jardim Europa: casas entre copas de árvores e a torre do Lumen ao centro, com a cidade ao fundo
+figcaption	Jardim Europa — vista aérea ilustrativa
+h2	Assinado por quem entende de
+@alt	Maquete física branca da torre, com as varandas ajardinadas, sobre uma mesa de madeira sob uma luminária pendente.
+figcaption	Maquete física — escala 1:100
+dt	Incorporação e construção
+span	Arvo Incorporadora
+span	Arvo Construtora
+dt	Arquitetura
+dd	Estúdio Vão Arquitetura
+dt	Paisagismo
+dd	Raiz Paisagismo
+dt	Interiores das áreas comuns
+dd	Casa Ateliê
+dt	Terreno
+dd	3.800 m²
+span	65% ajardinado
+dt	Pavimentos
+dt	Residências
+span	180 m², 240 m² e coberturas de 420 m²
+dd	3 a 6
+span	por residência
+dt	Entrega prevista
+dd	Dezembro de 2028
+dt	Registro
+dd	R.02 da matrícula nº 000.000
+span	13º Oficial de RI de São Paulo (exemplo)
+p	Desde 2006, poucos projetos por vez, com poucas unidades e arquitetura autoral. Prédios pensados com quem projeta, quem constrói e quem vai morar neles.
+span	Receber o memorial descritivo
+span	(WhatsApp, abre em nova aba)
+span	Ano de fundação
+span	Fundada em 2006
+span	Empreendimentos entregues
+span	18 empreendimentos entregues
+small	mil m²
+span	Construídos
+span	420 mil metros quadrados construídos
+p	Dados de exemplo.
+p	Visita
+h2	Venha conhecer o
+em	decorado
+p	Atendimento com hora marcada, todos os dias, das 10h às 19h.
+label	Seu nome
+legend	Interesse
+span	Ainda não sei
+legend	Melhor dia
+span	Durante a semana
+span	Fim de semana
+legend	Melhor horário
+span	Manhã
+span	Tarde
+span	Noite
+label	Observação
+span	opcional
+@placeholder	Quem vem junto, uma pergunta, um dia específico…
+p	Prévia da mensagem
+p	Olá, vim pelo site do Lumen Jardim Europa e gostaria de agendar uma visita ao decorado.
+span	Enviar pelo WhatsApp
+p	O WhatsApp abre em nova aba com a mensagem pronta. Nada é enviado nem guardado por esta página.
+h3	Decorado e atendimento
+dt	Decorado e stand
+span	Como chegar
+span	(Google Maps, abre em nova aba)
+dt	Horário
+span	Todos os dias, das 10h às 19h
+span	Com hora marcada
+dt	WhatsApp
+span	(abre em nova aba)
+dt	E-mail
+a	atendimento@lumenjardimeuropa.com.br
+@aria-label	Rodapé
+span	Voltar ao topo
+p	Incorporação registrada sob o R.02 da matrícula nº 000.000 do 13º Oficial de Registro de Imóveis de São Paulo (exemplo).
+p	Perspectivas e imagens meramente ilustrativas. Metragens privativas aproximadas; plantas sujeitas a alterações.
+p	Arvo Incorporadora · CNPJ 00.000.000/0001-00 (exemplo)
+p	Intermediação: Arvo Vendas · CRECI-J 00000 (exemplo)
+p	Página de demonstração com dados de exemplo.
+span	LUMEN
+@js	Olá, vim pelo site do Lumen Jardim Europa e gostaria de mais informações.
+@js	Olá, vim pelo site do Lumen Jardim Europa e gostaria de conhecer o projeto.
+@js	Olá, vim pelo site do Lumen Jardim Europa e gostaria de receber as plantas completas.
+@js	Olá, vim pelo site do Lumen Jardim Europa e gostaria de saber mais sobre as áreas comuns.
+@js	Olá, vim pelo site do Lumen Jardim Europa e gostaria de saber mais sobre a localização.
+@js	Olá, vim pelo site do Lumen Jardim Europa e gostaria de receber o memorial descritivo.
+@js	Demais áreas comuns
+@js	Conte como podemos chamar você para marcarmos a visita.

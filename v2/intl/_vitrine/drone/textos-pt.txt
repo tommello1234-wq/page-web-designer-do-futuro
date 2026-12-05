@@ -1,0 +1,213 @@
+title	AERIS X — O céu mudou de dono
+@meta	AERIS X: drone de cinema autônomo com câmera 1″ em 8K, 52 minutos de voo, LiDAR 360° e 20 km de transmissão. Pré-venda do Lote 02 aberta.
+span	AERIS OS 4.2
+span	CHECAGEM PRÉ-VOO
+li	IMU calibrada
+li	Bússola alinhada
+li	GPS · 28 satélites
+li	Link O5 · 20 km
+li	LiDAR 360° online
+li	Bateria 100%
+div	Calibrando sistemas…
+span	ALT 000 m
+@aria-label	AERIS — início
+span	AERIS
+@aria-label	Seções
+a	Voo
+a	Câmera
+a	Anatomia
+a	Sensores
+a	Galeria
+span	Pré-venda
+@aria-label	O céu mudou de dono.
+span	o céu
+span	mudou
+span	de don
+em	o.
+span	Teste o voo
+@aria-label	Pausar simulação
+span	Vento
+output	38 km/h
+span	Rajadas
+span	Altitude
+output	120 m
+@aria-label	Modo de voo
+button	Cine
+button	Normal
+button	Sport
+p	Estabilidade
+br	em rajadas
+sup	X
+span	Voe onde
+span	ninguém filmou
+span	ainda.
+p	Câmera 1″ em 8K, 52 minutos no ar e um copiloto de IA que desvia de tudo. O AERIS X cabe na mochila e voa como um estúdio inteiro.
+@alt	Dunas no deserto fotografadas de cima
+span	REC ● 8K RAW
+p	Drone de 249 g com câmera de cinema, LiDAR 360° e transmissão ao vivo a 20 km.
+span	Clique para uma manobra
+span	Role para decolar
+span	FEED · CÂMERA 1″
+span	● CONECTANDO
+span	entre
+span	na lente.
+span	O5 LINK · 4K/60 · 20 KM
+span	LATÊNCIA 28 ms
+span	CINE
+span	REC
+small	ALT
+small	m
+small	VEL
+small	km/h
+span	DIST
+span	km
+span	BAT
+span	GPS
+span	8K · 60 · HDR
+span	01 — Decolagem
+h3	Decola em 1,8 s.
+br	Estabiliza antes de você piscar.
+span	02 — Percepção 360°
+h3	Penhasco à frente?
+br	Ele viu a 40 metros.
+span	03 — Transmissão O5
+h3	Vídeo 4K ao vivo
+br	a até 20 km de você.
+span	04 — Acima das nuvens
+h3	Isso foi só o seu scroll.
+br	Imagine o controle na mão.
+span	03 — Anatomia
+h2	Engenharia que você não vê.
+em	Até agora.
+p	Role para desmontar o AERIS X peça por peça.
+strong	CMOS 1″ · 50 MP
+p	8K a 60 qps, 14 stops de faixa dinâmica e RAW 12-bit.
+h4	Gimbal
+strong	3 eixos · ±0,005°
+p	Horizonte travado mesmo com rajadas de 45 km/h.
+h4	Propulsão
+strong	4 motores · 38.000 rpm
+p	Hélices de baixo ruído: 58 dB a 2 metros.
+h4	Percepção
+strong	LiDAR + 8 câmeras
+p	Mapa 3D do entorno atualizado 120 vezes por segundo.
+h4	Energia
+strong	5.000 mAh · 52 min
+p	De 0 a 80% em 35 minutos de recarga.
+h4	Chassi
+strong	Carbono + magnésio
+p	Braços dobráveis. Estrutura inteira em 249 g.
+span	g
+small	Peso de decolagem
+span	Vista explodida
+span	04 — Percepção
+h2	Tente
+em	acertá-lo.
+p	Aproxime o cursor do drone. O AERIS X enxerga 360° ao redor e reage em 20 milissegundos — mais rápido que um reflexo humano.
+small	Distância
+small	Status
+b	LIVRE
+small	Desvios
+small	de percepção
+small	alcance do LiDAR
+span	ms
+small	tempo de reação
+span	TOPS
+small	de IA embarcada
+p	Toque perto do drone para lançar um obstáculo
+span	05 — Galeria
+h2	Capturado
+em	no céu.
+p	Seis lugares, uma mochila. Cada quadro abaixo saiu da câmera 1″ do AERIS X em RAW 12-bit.
+span	Continue rolando →
+@alt	Surfista remando em água turquesa vista de cima
+strong	Fernando de Noronha
+span	3°51′S · ALT 90 m · ISO 100 · 1/2000
+@alt	Estrada sinuosa em floresta de outono vista de cima
+strong	Vermont, EUA
+span	44°N · ALT 140 m · ISO 200 · 1/800
+@alt	Cidade à noite com rastros de luz vista do alto
+strong	São Paulo
+span	23°33′S · ALT 300 m · ISO 1600 · 2″
+@alt	Ondas em praia de areia preta vista de cima
+strong	Vík, Islândia
+span	63°N · ALT 120 m · ISO 100 · 1/1000
+@alt	Caravana de camelos nas dunas ao pôr do sol
+strong	Merzouga, Marrocos
+span	31°N · ALT 60 m · ISO 100 · 1/1600
+@alt	Cordada de alpinistas atravessando uma geleira
+strong	Vatnajökull, Islândia
+span	64°N · ALT 75 m · ISO 100 · 1/1250
+@aria-label	4,9 de 5 estrelas
+small	12.480 pilotos na pré-venda 01
+p	“Troquei o aluguel de helicóptero por uma mochila.”
+cite	Marina Duarte · diretora de fotografia
+p	“O desvio de obstáculos salvou meu drone na primeira semana.”
+cite	Rafael Nunes · criador de conteúdo
+p	“52 minutos no ar mudam completamente o jeito de filmar.”
+cite	Camila Rocha · cinegrafista de expedições
+span	DECOLAGEM
+span	8K/60 HDR
+span	52 min de voo
+span	20 km de alcance
+span	LiDAR 360°
+span	249 g
+span	06 — Pouso
+h2	Toda landing page precisa de um
+em	pouso.
+p	Escolha a cor — o seu AERIS X já está na plataforma, esperando você.
+span	ZONA DE POUSO
+span	AGUARDANDO
+span	LAT −23,5505 · LON −46,6333
+@aria-label	Cor do drone
+span	Grafite
+span	Ártico
+span	Sinal
+span	Pré-venda · Lote 02
+h3	Seu kit de voo
+@aria-label	Kit
+strong	Essencial
+b	R$ 6.990
+small	Drone, 1 bateria e controle RC-N3
+span	Mais escolhido
+strong	Fly More
+b	R$ 8.490
+small	+ 3 baterias, hub de carga, bolsa e 6 hélices extras
+strong	Creator Pro
+b	R$ 10.990
+small	+ controle com tela 7″, filtros ND e 1 ano de AERIS Care
+small	12x sem juros
+strong	R$
+div	ou
+div	no Pix
+@aria-label	Tempo restante do lote
+small	dias
+small	horas
+small	min
+small	seg
+p	vendido · restam 214 unidades
+span	Garantir meu AERIS X
+b	Frete grátis
+span	com seguro total
+b	30 dias
+span	para devolver
+b	2 anos
+span	de garantia
+b	Pagamento
+span	100% seguro
+summary	Preciso de licença para voar?
+p	Com 249 g, o AERIS X fica abaixo do limite que exige registro na maioria dos países. Ainda assim, siga as regras locais de espaço aéreo.
+summary	Quando recebo o meu?
+p	Os pedidos do Lote 02 são enviados em até 15 dias úteis após a confirmação do pagamento, com rastreio em tempo real.
+summary	Dá para usar com o celular?
+p	Sim. O app AERIS Fly funciona em iOS e Android, e o controle RC-N3 acopla qualquer celular de até 7″.
+span	Agora é a sua vez.
+a	Reservar o meu →
+span	A
+span	E
+span	R
+span	I
+span	S
+span	© 2026 AERIS Robotics
+span	Suporte · Garantia · Privacidade
+a	Voltar ao topo ↑

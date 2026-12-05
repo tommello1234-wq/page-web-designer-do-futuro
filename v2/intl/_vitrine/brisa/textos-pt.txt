@@ -1,0 +1,36 @@
+title	Brisa Zero · Refrigerante zero açúcar com sabor do Brasil
+@meta	Brisa Zero: refrigerante sem açúcar com sabores brasileiros. Maracujá, Limão & Hortelã e Açaí, gelado, leve e com bolha em cada gole.
+@meta	Brisa Zero · Zero açúcar, sabor do Brasil
+@meta	Gelado, leve e com sabor de fruta de verdade. Maracujá, Limão & Hortelã e Açaí.
+a	Pular para os sabores
+@aria-label	Brisa Zero, início
+span	brisa
+@aria-label	Principal
+a	Início
+a	Sabores
+a	Ingredientes
+a	Sustentável
+a	Avaliações
+@aria-label	Fale conosco no WhatsApp
+span	Fale conosco
+@aria-label	Abrir menu
+span	Zero
+span	açúcar.
+p	Gelado, leve e com sabor de fruta de verdade. Zero açúcar, zero culpa, bolha em cada gole.
+span	Comprar agora
+@aria-label	Prêmio de design, Bebidas 2026
+h2	Escolha o sabor
+span	Maracujá
+span	R$ 6,90 · lata 350 ml
+span	Sabor
+span	do Brasil.
+@aria-label	Lata de Brisa Zero sabor Maracujá. Arraste ou use as setas do teclado para girar.
+@alt	Lata de Brisa Zero sabor Maracujá
+p	© 2026 Brisa Zero, marca fictícia de demonstração · Criada por
+a	Upward Academy
+@js	Limão & Hortelã
+@js	Açaí
+@js	ZERO AÇÚCAR
+@js	Olá! Quero falar com a Brisa Zero.
+@js	Lata 3D indisponível, usando imagem estática.
+@js	Zeroaçúcar.

@@ -1,0 +1,252 @@
+title	Moura Arquitetura & Interiores · Residências e interiores de alto padrão em São Paulo
+@meta	Estúdio de arquitetura e interiores no Jardim Europa, São Paulo. Projetamos residências, apartamentos e interiores de alto padrão, do primeiro croqui à entrega.
+@meta	Moura Arquitetura & Interiores · São Paulo
+@meta	Casas feitas de luz, matéria e tempo. Residências, apartamentos e interiores de alto padrão.
+a	Pular para o conteúdo
+span	Manifesto
+@aria-label	Moura Arquitetura & Interiores, voltar ao início
+span	Moura
+span	Arquitetura & Interiores
+@aria-label	Principal
+a	Projetos
+a	Materiais
+a	Processo
+a	Estúdio
+a	Perguntas
+span	Começar um projeto
+span	Abrir menu
+@aria-label	Menu
+span	Fechar menu
+@aria-label	Menu principal
+p	Jardim Europa, São Paulo · seg a sex, 9h–19h
+span	Estúdio de arquitetura e interiores
+span	Jardim Europa, São Paulo
+span	desde 2009
+h1	Casas feitas de
+em	luz,
+h1	matéria e tempo.
+p	Residências, apartamentos e interiores de alto padrão, do primeiro croqui à última peça no lugar.
+a	Ver projetos
+span	Casa Jardim Europa
+span	Sala de estar
+span	620 m²
+span	Role
+h2	Uma casa boa não chama atenção para si. Ela organiza a
+h2	acolhe o tempo e deixa a vida acontecer.
+@alt	Sala de estar da Casa Jardim Europa: painel de freijó, sofá de linho e mesa de travertino diante de caixilhos abertos para o jardim.
+p	Somos um estúdio pequeno por escolha. Assumimos poucos projetos por ano para que cada casa tenha a atenção da sócia do primeiro traço à entrega das chaves.
+p	Desenhamos a partir do terreno, da luz e da rotina de quem vai morar — nunca a partir de tendências. Concreto, madeira, pedra e linho: materiais honestos, que ficam mais bonitos com o tempo.
+span	anos de estúdio
+span	projetos entregues
+span	92 mil
+span	m² projetados
+span	casas novas por ano, no máximo
+a	Conhecer o estúdio
+h2	Casas que já têm
+em	moradores
+p	Uma seleção de obras entregues nos últimos anos. Arraste para o lado — ou continue rolando.
+p	obras selecionadas
+@alt	Casa Cidade Jardim: volume de concreto com brises de madeira suspenso sobre o jardim e a piscina
+h3	Casa Cidade Jardim
+dt	Local
+dd	São Paulo, SP
+dt	Área
+dd	720 m²
+dt	Ano
+dt	Escopo
+dd	Arquitetura e interiores
+p	Um volume de concreto suspenso sobre o jardim, com brises de cumaru que filtram o sol da tarde.
+@alt	Casa Baleia: varanda com pergolado de madeira clara e sofá de linho aberta para o mar e a mata
+h3	Casa Baleia
+dd	São Sebastião, SP
+dd	540 m²
+p	Varanda de freijó aberta para o mar e a mata; a casa inteira se abre nos dias de calor.
+@alt	Apartamento Alto de Pinheiros: sala de jantar em madeira com estante e a copa das árvores pela janela
+h3	Apartamento Alto de Pinheiros
+dd	310 m²
+dd	Interiores
+p	Planta liberada, marcenaria sob medida e a copa das árvores como paisagem.
+@alt	Casa Pacaembu: escada solta de madeira maciça contra o concreto aparente, sob luz zenital
+h3	Casa Pacaembu
+dd	460 m²
+dd	Reforma e interiores
+p	Escada solta em madeira maciça contra o concreto aparente, sob a luz zenital.
+@alt	Casa Jardim América: banho todo em travertino com metais de latão, aberto para um jardim interno
+h3	Casa Jardim América
+dd	610 m²
+p	Banho em travertino aberto para um jardim interno, como uma pequena clareira.
+h3	Portfólio completo, plantas e visitas a obras entregues.
+p	Sob consulta, para quem está começando um projeto com o estúdio.
+span	Pedir portfólio
+span	Projeto
+span	de
+@aria-label	Projeto anterior
+@aria-label	Próximo projeto
+p	Do croqui ao espaço
+h2	Tudo começa num
+em	traço
+h2	à mão.
+p	O primeiro estudo da sala da Casa Jardim Europa — a mesma que abre esta página — e o ambiente entregue dois anos depois. Arraste para comparar.
+@alt	Sala da Casa Jardim Europa entregue: painel de freijó, sofá de linho, mesa de travertino e caixilhos de piso a teto para o jardim
+@alt	Croqui à mão, em grafite e aquarela leve, da mesma sala no estudo de 2022
+span	Croqui · 2022
+span	Entrega · 2024
+@aria-label	Comparar croqui e foto final
+dt	Pé-direito
+dd	3,40 m
+dt	Caixilhos
+dd	De piso a teto
+dt	Piso
+dd	Travertino romano
+dt	Painel
+dd	Freijó
+dt	Estudo
+dt	Entrega
+a	Conversar sobre o seu estudo
+h2	Poucos materiais, escolhidos para
+em	envelhecer
+h2	bem.
+p	Montamos a paleta de cada casa sobre a mesa, com amostras reais, e só então desenhamos os detalhes. Passe o cursor — ou toque — para ver cada matéria aplicada.
+@alt	Banho todo em travertino, aberto para um jardim interno, com metais de latão.
+@alt	Escada solta de madeira contra parede de concreto aparente, sob luz zenital.
+@alt	Fachada de concreto com brises verticais de cumaru sobre o jardim.
+@alt	Varanda com pergolado de freijó, sofá de linho e vista para o mar.
+@alt	Sala com mesa de travertino e vasos de argila diante do jardim.
+@alt	Sala de jantar de madeira com estofados de linho e a cidade pela janela.
+span	Banho
+@aria-label	Paleta de materiais
+span	Pisos e banhos — levigado, sem resina
+span	Concreto aparente
+span	Estrutura e paredes — fôrma de tábua
+span	Cumaru
+span	Brises e fachadas — óleo natural
+span	Pergolados, decks e marcenaria
+span	Terracota
+span	Vasos, peças e revestimentos — argila queimada
+span	Linho
+span	Cortinas, estofados e roupa de casa
+h2	Seis etapas, uma só
+em	interlocutora
+p	Do primeiro café à casa pronta, a Cecília acompanha cada decisão. Prazos de referência — cada projeto recebe o seu.
+@alt	Mesa de desenho com plantas, maquete de madeira, lápis e amostras de pedra e madeira, com a cidade pela janela.
+span	Mesa de projeto
+span	Estúdio no Jardim Europa
+span	Agendar a primeira conversa
+h3	Escuta
+p	Uma conversa longa, na sua casa ou no estúdio, sobre rotina, hábitos e desejos. Visitamos o terreno ou o imóvel e levantamos o que existe.
+dt	Prazo de referência
+dd	2 a 3 semanas
+dt	Entregas
+dd	Programa de necessidades, levantamento
+h3	Estudo preliminar
+p	Croquis à mão, maquete física e as primeiras decisões de implantação, luz e circulação.
+dd	4 a 6 semanas
+dd	Croquis, maquete de estudo
+h3	Anteprojeto
+p	Plantas, cortes e maquete 3D. A paleta de materiais é montada sobre a mesa, com amostras reais.
+dd	6 a 8 semanas
+dd	Plantas, 3D, paleta
+h3	Executivo e interiores
+p	Detalhamento completo de marcenaria, iluminação, metais e pedras, compatibilizado com as engenharias.
+dd	8 a 12 semanas
+dd	Projeto executivo, detalhamentos
+h3	Acompanhamento de obra
+p	Visitas semanais, conferência de cada detalhe e conversa direta com a construtora e os fornecedores.
+dd	Durante a obra
+dd	Relatórios de visita
+h3	Entrega e styling
+p	Mobiliário, arte e roupa de casa no lugar. Você chega e a casa está pronta para morar.
+dd	2 a 4 semanas
+dd	Casa pronta
+p	Prazos de referência para uma casa nova; o cronograma de cada projeto vem na proposta.
+@alt	Retrato de Cecília Moura, de camisa de linho, apoiada na mesa do estúdio ao lado de uma maquete branca; ao fundo, uma estante de amostras.
+@alt	Amostras de materiais sobre linho, vistas de cima: travertino, concreto, madeiras, terracota e latão.
+span	Cecília Moura no estúdio
+span	Jardim Europa
+h2	Cecília Moura, arquiteta e sócia
+em	fundadora
+p	Só começo a desenhar uma casa depois de entender como a família acorda.
+p	Formada pela FAU-USP, com passagens por escritórios em Lisboa e em São Paulo, Cecília fundou o estúdio em 2009 com uma ideia simples: projetar menos casas, e melhor.
+p	Hoje lidera uma equipe de nove arquitetos e designers numa casa-ateliê no Jardim Europa, onde cada cliente é recebido com a mesa de materiais posta.
+dt	Formação
+dd	FAU-USP
+dt	Equipe
+dd	9 pessoas
+dt	Registro
+dd	CAU A000000-0 (exemplo)
+span	Cecília Moura
+span	Conversar com a Cecília
+a	Enviar briefing
+h2	Perguntas que ouvimos na primeira
+em	conversa
+p	Não encontrou a sua?
+a	Perguntar pelo WhatsApp
+span	Vocês atendem fora de São Paulo?
+p	Sim. Projetamos casas no litoral norte, no interior de São Paulo e em outras capitais. As visitas ao terreno e à obra entram no cronograma desde o início.
+span	Vocês fazem projetos só de interiores?
+p	Fazemos. Cerca de um terço dos nossos projetos é de interiores ou reforma de apartamentos, com o mesmo cuidado de detalhamento de uma casa nova.
+span	Como são definidos os honorários?
+p	Por escopo, área e complexidade. Depois da primeira conversa, enviamos uma proposta detalhada com etapas, entregas e cronograma.
+span	Quanto tempo leva um projeto?
+p	Uma casa nova costuma levar de cinco a sete meses de projeto antes da obra; interiores, de três a cinco. O prazo de cada caso é definido na proposta.
+span	Vocês acompanham a obra?
+p	Sim. Fazemos visitas semanais, conferimos cada detalhe e falamos direto com a construtora e os fornecedores até a entrega.
+span	Preciso já ter o terreno?
+p	Não. Podemos ajudar a avaliar terrenos ou imóveis antes da compra, olhando insolação, vizinhança e potencial de projeto.
+p	Briefing
+h2	Conte sobre a casa que você
+em	imagina
+p	Responda o que souber — leva dois minutos. O briefing chega direto no WhatsApp do estúdio e a Cecília responde pessoalmente.
+dd	Rua Exemplo, 000 · Jardim Europa · São Paulo – SP
+dt	Atendimento
+dd	Com hora marcada, seg a sex, 9h–19h
+dt	E-mail
+a	estudio@mouraarquitetura.com.br
+dt	Instagram
+dd	@moura.arq
+dt	WhatsApp
+a	Falar direto
+p	Prévia da mensagem
+p	Ficha de briefing — Moura Arquitetura & Interiores
+label	Seu nome
+legend	Tipo de projeto
+span	Casa nova
+span	Reforma de casa
+span	Apartamento
+span	Casa de praia ou campo
+label	Onde fica
+@placeholder	Bairro, cidade
+legend	Área aproximada
+span	Até 150 m²
+span	150 a 300 m²
+span	300 a 600 m²
+span	Acima de 600 m²
+legend	Momento
+span	Ainda pesquisando
+span	Já tenho o terreno ou o imóvel
+span	Quero começar nos próximos meses
+label	Conte um pouco
+@placeholder	Quem vai morar, o que não pode faltar, referências…
+span	Enviar briefing pelo WhatsApp
+p	O WhatsApp abre com a mensagem pronta; nada fica salvo nesta página.
+p	Rua Exemplo, 000
+p	Jardim Europa · São Paulo – SP
+p	Contato
+span	no Instagram
+@aria-label	Rodapé
+p	Navegação
+a	Voltar ao topo
+p	Responsável técnica: Arq. Cecília Moura · CAU A000000-0 (exemplo)
+p	Moura Arquitetura & Interiores Ltda. · CNPJ 00.000.000/0001-00 (exemplo)
+p	Imagens ilustrativas. Página de demonstração com dados de exemplo.
+@js	Olá, vim pelo site da Moura Arquitetura e gostaria de conversar sobre um projeto.
+@js	Olá, vim pelo site da Moura Arquitetura e gostaria de começar um projeto.
+@js	Olá, vim pelo site e gostaria de conhecer melhor o estúdio.
+@js	Olá, vim pelo site e gostaria de receber o portfólio completo do estúdio.
+@js	Olá, vim pelo site e gostaria de entender como funciona o estudo preliminar.
+@js	Olá, vim pelo site e gostaria de conversar sobre os materiais do meu projeto.
+@js	Olá, vim pelo site e gostaria de agendar a primeira conversa (etapa de escuta).
+@js	Olá, vim pelo site e gostaria de conversar com a arquiteta Cecília Moura.
+@js	Olá, vim pelo site e tenho uma dúvida sobre como o estúdio trabalha.
+@js	Olá, vim pelo site da Moura Arquitetura. Segue meu briefing:
+@js	Diga como podemos chamar você.

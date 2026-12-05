@@ -1,0 +1,857 @@
+title	Roadster · O carro que sobe paredes e voa
+@meta	O novo Roadster subiu uma rampa invertida, girou no ar e pousou com propulsores de gás frio. Sucção multimodo, 0 a 60 mph em menos de 1 segundo e três versões: Performance, Thrust e Rocket.
+@meta	Roadster · Gravidade opcional
+@meta	Sobe a rampa, anda de cabeça para baixo e desce com propulsores. Uma apresentação do novo Roadster.
+a	Pular para o conteúdo
+span	Roadster · checagem pré-voo
+span	Pressurizando
+li	Sucção multimodo
+b	ok
+li	Aero ativa
+li	Steer-by-wire
+li	Tanques COPV · 600 L
+li	Propulsores a gás frio · 10/10
+@aria-label	Curso
+@aria-label	Web Designer do Futuro
+p	Quer aprender a criar páginas
+span	como essa
+a	Quero aprender
+@aria-label	Abrir menu
+span	Menu
+span	Fechar
+p	Waco, Texas ·
+@aria-label	Roadster, voltar ao início
+@aria-label	Idioma
+button	PT
+button	EN
+span	Reservar
+@aria-label	Seções
+a	Rampa
+a	3D
+a	Sucção
+a	Por dentro
+a	Propulsores
+a	Design
+a	Pilote
+a	Versões
+a	História
+p	Apresentado em 15.10.2026, perto de Waco, Texas. Produção a partir de 2028.
+span	Reservar no site da Tesla
+@aria-label	Roadster
+span	Road
+span	ster
+p	10 propulsores · 600 L de ar
+@aria-label	O Roadster sobe uma rampa que vira teto, gira no ar e pousa com propulsores
+b	3 versões
+span	Performance · Thrust · Rocket
+p	Sobe paredes.
+p	Voa com
+p	propulsores.
+span	Ver a rampa
+p	O novo Roadster subiu uma rampa invertida, andou de cabeça para baixo e pousou com propulsores de gás frio, ao vivo, no Texas.
+a	Como isso é possível?
+h2	Pilote você mesmo
+p	Solte o carro do topo da rampa e pouse com 600 L de ar.
+@aria-label	Carro em 3D
+span	Soltar o carro
+span	Role para subir
+div	REC
+div	CAM 01 · Rampa invertida
+span	Atitude
+b	ativa
+li	Invertido
+b	disparando
+li	Pouso
+b	confirmado
+@aria-label	O que acontece na rampa
+span	00 · Largada
+p	Parado ao pé de uma rampa que começa no chão e termina virada para baixo.
+span	01 · Sucção ligada
+p	Ventiladores puxam o ar de baixo do carro. A pista fica vertical e ele continua subindo.
+span	02 · De cabeça para baixo
+p	No alto, a pista vira teto. A sucção segura o carro invertido, sem cair.
+span	03 · Propulsores
+p	Ele se solta, gira no ar e os jatos de gás frio controlam a descida.
+span	04 · Pouso
+p	Rodas no chão, envolto em vapor. Foi assim, ao vivo, na apresentação.
+h2	Gire. Abra.
+h2	Dispare.
+p	Pousou.
+p	Agora, de perto.
+p	Gás frio.
+p	Dez bocais.
+@aria-label	Modelo 3D do Roadster. Arraste ou use as setas do teclado para girar.
+@alt	O Roadster de frente, em três quartos, no estúdio
+span	Montando o modelo
+em	Faróis escondidos
+em	Vidro Gold Glazed
+em	Rodas de raios finos
+em	Portas para cima
+em	Lanterna de ponta a ponta
+em	Propulsores de gás frio
+em	Asa ativa
+p	Modelo 3D
+p	É o Roadster inteiro, montado em código a partir das fotos oficiais. No fim da descida ele fica com você: gire, abra as portas, ligue os jatos.
+p	10 propulsores ligados a 600 litros de ar comprimido. Atuadores totalmente elétricos fazem ajustes finos em fração de segundo e seguram o carro no ar.
+p	Um Roadster montado em código a partir das fotos oficiais: a cunha baixa, a cabine em bolha, o vidro dourado, a asa e os bocais de gás frio. Abra as portas, ligue os jatos.
+p	Modelo conceitual com proporções tiradas das fotos da Tesla. Não é o arquivo oficial do carro.
+p	CAM 02 · Estúdio ·
+dt	Azimute
+dt	Elevação
+dt	Altura
+dd	0,00 m
+span	Bocais de gás frio
+span	Ar comprimido
+b	600 L
+span	Atuadores
+b	Em espera
+@aria-label	Controles do modelo 3D
+p	Sistemas
+span	Portas
+span	Asa
+span	Luzes
+p	Câmera
+button	Frente
+button	Lateral
+button	Traseira
+button	Topo
+span	Arraste para girar
+span	Role para ligar os jatos
+b	T
+p	Telemetria
+h2	Números de foguete.
+p	Os números da apresentação, cada um com a fonte logo abaixo. Milhas e mph convertidas para quilômetros.
+span	CAM 02 · Vista de cima · 2× lento
+div	Jato de ar na largada
+span	Menos de 1 segundo
+small	s
+span	T·01
+p	Arrancada · versão Thrust
+small	mph
+p	De 0 a 97 km/h em menos de um segundo, com propulsores de gás frio na traseira.
+span	T·02
+p	Velocidade máxima
+small	acima de
+span	km/h
+p	Mais de 230 mph.
+span	T·03
+p	Autonomia
+small	cerca de
+span	km
+p	300 milhas por carga.
+span	500 km
+span	T·04
+p	Atuadores elétricos, ajustes em fração de segundo.
+span	T·05
+span	litros
+span	COPV
+p	Em tanques de fibra de carbono, como os da SpaceX. Recarregável.
+span	T·06
+p	Início da produção
+span	1ª apresentação
+span	A rampa
+span	Produção
+p	Segundo Musk. Preço ainda não anunciado.
+p	Fontes: tesla.com/roadster e TechCrunch, 15/10/2026 (0 a 60 mph na versão Thrust, velocidade máxima, autonomia). 10 propulsores e 600 litros de ar comprimido: Lars Moravy, VP de engenharia, ao TechCrunch. Produção em 2028: Elon Musk. Conversões de mph e milhas são aproximadas.
+@alt	Frente do Roadster em estúdio: baixa, em cunha, faróis escondidos.
+span	CAM 03 · Frente · estúdio
+h2	Além dos limites
+span	da física.
+p	Um sistema de ventiladores multimodo, com vedação contra o solo, puxa o ar de baixo do carro. A pressão para baixo é tanta que segura o Roadster de cabeça para baixo, mesmo parado.
+@alt	O Roadster de perfil, em estúdio, com um diagrama: setas de pressão sobre o carro, a área vedada embaixo dele e o ar sendo puxado para fora.
+span	CAM 04 · Perfil · Diagrama ilustrativo
+b	Pressão parado
+p	Ventiladores elétricos e asas ativas geram pressão aerodinâmica enorme com velocidade zero.
+b	Vedação contra o solo
+p	O espaço sob o carro fica fechado. É de lá que os ventiladores puxam o ar.
+b	Ar para fora
+p	Os ventiladores tiram o ar de baixo do carro. A sucção é tanta que o segura de cabeça para baixo, mesmo parado.
+p	Role para acelerar
+h3	Pressão no zero.
+p	Num carro comum, a pressão aerodinâmica cresce com a velocidade: parado, ela não existe. Com os ventiladores, ela já está lá antes de o carro sair do lugar.
+span	Velocidade relativa
+span	Modo Pista ·
+b	Alta pressão
+li	Ventilador multimodo
+li	Baixo arrasto
+li	Limite do pneu
+span	Pressão aerodinâmica
+span	Limite de carga do pneu
+span	do limite
+span	Parado
+label	Velocidade
+span	· arraste ou use as setas
+span	Máxima
+@aria-label	Modo Pista
+@alt	Traseira do Roadster vista de cima, com a lanterna vermelha de ponta a ponta.
+p	O Modo Pista abaixa o carro e muda a suspensão. E deixa você escolher:
+@aria-label	Escolha do Modo Pista
+span	Multimodo
+p	Limite de carga do pneu = 100%
+p	Parado. A pressão já está lá: vem dos ventiladores.
+p	Ilustrativo: redesenhado a partir do gráfico da Tesla (pressão aerodinâmica × velocidade). Escala relativa, em porcentagem do limite de carga do pneu; sem valores absolutos de força.
+p	Role · teste de teto
+h3	Parado.
+h3	De cabeça para baixo.
+p	A sucção segura o Roadster no teto mesmo com velocidade zero. Role e veja o que a gravidade faz quando ela desliga.
+b	Ligada
+b	Desligada
+p	Sucção ligada. O carro está preso ao teto.
+p	Simulação ilustrativa. Andar de cabeça para baixo é coisa da versão Rocket.
+span	REC · CAM 05 · Teste de teto
+b	0 km/h
+span	Vedação contra o teto
+span	Ar puxado para fora
+span	Pressão do ar empurra para cima
+span	◀◀ Rebobinando
+span	Religar a sucção
+@aria-label	Raio-X do Roadster: roda de raios finos, estrutura, ventilador da sucção, jato de gás frio, tanques de ar e propulsor
+span	Raio-X · filme oficial
+span	6 cortes
+span	Por dentro,
+span	em raio-X.
+p	Seis cortes do filme oficial, do aro da roda ao jato do propulsor.
+span	Role devagar: cada peça aparece com o que ela faz.
+p	Role para escanear
+span	Raio-X · vista técnica
+li	Roda
+li	Estrutura
+li	Gás frio
+li	Tanques
+li	Propulsor
+p	Imagens: Tesla, filme “The Last Best Driver’s Car”
+@aria-label	O que aparece em cada corte do raio-X
+span	Scan 01 · Roda
+h3	Raios finos, roda superleve.
+p	As rodas de raios finos fazem parte do desenho Hidden Aero, com a aerodinâmica embutida na carroceria.
+li	Hidden Aero
+li	Superleve
+span	Scan 02 · Estrutura
+h3	Magnésio, titânio e carbono.
+p	O que a Tesla chama de controle de massa: magnésio, titânio e fibra de carbono, comandos manuais e banco em posição fixa.
+li	Controle de massa
+li	Bocais traseiros
+span	Scan 03 · Sucção
+h3	O ventilador que segura o carro.
+p	A sucção multimodo veda contra o solo e puxa o ar de baixo do carro. Força suficiente para segurá-lo de cabeça para baixo, mesmo parado.
+li	Velocidade zero
+span	Scan 04 · Gás frio
+h3	Ar comprimido, sem chama.
+p	Propulsor de gás frio: o empurrão vem do ar sob pressão saindo pelo bocal, sem combustão. É ele que move e estabiliza o carro no ar.
+li	Sem combustão
+span	Scan 05 · Tanques
+h3	600 litros de ar a bordo.
+p	Tanques COPV, vasos de pressão de fibra de carbono do mesmo tipo usado pela SpaceX, ocupam todo espaço vazio utilizável. O tanque é recarregável.
+li	600 L · Lars Moravy, Tesla
+span	Scan 06 · Propulsor
+h3	Dez bocais, atuador elétrico.
+p	Atuadores totalmente elétricos fazem ajustes finos em fração de segundo e estabilizam o carro em voo.
+li	10 propulsores
+li	Versão Rocket
+@aria-label	O Roadster se solta do alto da rampa de cabeça para baixo, gira no ar com jatos de gás frio e desce até pousar na fumaça
+span	2018 · Falcon Heavy
+p	Já colocamos o Roadster num foguete.
+span	Agora
+span	colocamos
+span	um foguete
+span	no Roadster.
+p	Role e o carro se solta
+dd	elétricos
+div	T+
+div	CAM 02 · Rampa, de perto
+span	Rolagem
+b	em espera
+span	Ar · 600 L
+small	Nível ilustrativo
+@aria-label	A descida com os propulsores, passo a passo
+span	00 · Topo
+p	No alto da rampa, de cabeça para baixo. Os primeiros jatos já empurram.
+span	01 · Giro
+p	Ele se solta. Os jatos de gás frio giram o carro no ar.
+span	02 · Estabiliza
+p	Atuadores elétricos corrigem em fração de segundo e seguram o carro nivelado.
+span	03 · Desce
+p	Jatos para baixo: a queda vira descida controlada, e o ar levanta uma nuvem.
+p	Rodas no chão, escondidas na nuvem que os próprios jatos levantaram.
+span	Giro
+span	Estabiliza
+span	Desce
+p	Console de voo
+h3	Dez bocais. Você no comando.
+p	A planta do Roadster vista de cima, com os 10 propulsores de gás frio em volta. Role e veja cada comando acender os bocais que fariam o trabalho e gastar ar do reservatório.
+p	Voo só na versão Rocket · por convite
+@aria-label	Área de voo. Com o foco aqui: seta para cima sobe, seta para a direita avança, seta para a esquerda gira, espaço faz pairar e R recarrega o ar.
+span	Rocket · console de voo
+span	Esquema ilustrativo
+span	Rumo
+span	Bocais
+span	Estado
+b	em solo
+span	relativa
+p	Clique aqui e use
+kbd	espaço
+@aria-label	Comandos dos propulsores
+span	Subir
+span	os 10, para baixo
+span	Avançar
+span	4 traseiros
+span	Girar
+span	2 pares diagonais
+span	Pairar
+span	pulsos alternados
+span	Reservatório · 600 L de ar
+@aria-label	Nível do reservatório de ar (ilustrativo)
+small	Nível ilustrativo: o consumo não é dado da Tesla. O tanque é recarregável.
+span	Recarregar
+p	Pronto. Em solo, reservatório cheio.
+dd	Frente, na diagonal
+dd	Laterais
+p	Esquema ilustrativo: a Tesla fala em 10 propulsores de gás frio com atuadores elétricos ligados a 600 litros de ar comprimido; a posição exata dos bocais e o consumo aqui são uma simulação. Voo e direção de cabeça para baixo são da versão Rocket, só por convite e não aprovada para vias públicas.
+span	Ano White · Gold Glazed · Titânio · Ano White · Gold Glazed · Titânio ·
+p	Estúdio · CAM 05
+h2	Acabamento de foguete.
+p	Pintura de técnica aeroespacial, vidro com tom de viseira e detalhes em titânio. Passe pelo carro, capítulo por capítulo.
+span	Role para percorrer
+@aria-label	Capítulos do design
+@alt	O Roadster branco visto de frente, em três quartos, num estúdio escuro
+p	Frente 3/4
+h3	Liso de propósito.
+p	Faróis escondidos, aerodinâmica embutida na carroceria e rodas superleves de raios finos.
+@alt	O Roadster de perfil, pintura branca Ano White, em estúdio
+p	Ano White
+p	Perfil
+h3	Branco aeroespacial.
+p	Proteção UV e criogênica, dissipação eletrostática e resistência à corrosão: a ideia que protege foguetes antes do lançamento.
+@alt	O Roadster de frente com as portas abertas para cima e o vidro dourado à mostra
+p	Gold Glazed + titânio
+p	Portas abertas
+h3	Vidro de viseira.
+p	Fumê dourado que imita o revestimento de cobre das viseiras de traje espacial, com detalhes em titânio.
+@alt	A cabine branca com bancos de microcamurça cinza, o manche e a tela central
+p	Supersonic
+p	Cabine
+h3	Branco por dentro.
+p	Ultrawhite com microcamurça cinza, manche feito para o steer-by-wire, tela central e duas telas menores à frente.
+@alt	A suspensão com mola dourada ao lado do pneu, vista por dentro da carroceria
+p	Suspensão
+h3	Magnésio, titânio, carbono.
+p	Comandos manuais e banco em posição fixa. A Tesla chama isso de controle de massa.
+@alt	A asa traseira com a lanterna vermelha acesa de ponta a ponta e quatro bocais abaixo
+p	Lanterna
+p	Asa traseira
+h3	Uma linha vermelha.
+p	A lanterna corta a traseira de ponta a ponta, junto da asa e dos bocais.
+@aria-label	A traseira do Roadster em movimento, com a asa e a lanterna de ponta a ponta
+p	Linhagem
+p	Em movimento
+h3	SR-71. F-35. Roadster.
+p	Segundo a Tesla, o desenho tem inspiração no avião SR-71 e no caça F-35.
+p	Materiais
+p	Pintura · Ano White
+p	Técnica aeroespacial com proteção UV e criogênica, dissipação eletrostática e resistência à corrosão. A mesma ideia que protege foguetes antes do lançamento e na recuperação.
+span	Gold Glazed
+p	Vidros · Gold Glazed
+p	Fumê dourado que imita o revestimento de cobre das viseiras de traje espacial.
+span	Titânio
+p	Detalhes · Titânio
+p	Detalhes de acabamento em titânio. Com magnésio e fibra de carbono, entra no controle de massa do carro.
+@aria-label	Ir para um capítulo do design
+span	Agora é com você.
+span	Pouse o Roadster.
+p	No evento, ele se soltou do teto da rampa, girou no ar e desceu no vapor. Na versão Rocket, os propulsores de gás frio ficam em volta do carro. Agora quem pilota a descida é você.
+p	Simulador ilustrativo, com física simplificada. Nada aqui é dado oficial.
+@aria-label	Fases
+span	Vento cruzado
+span	Snake River Canyon
+p	Melhor nota
+span	Som
+@aria-label	Simulador de pouso do Roadster
+@aria-label	Simulador: o Roadster está preso de cabeça para baixo no teto da rampa invertida. A zona de pouso fica no chão, à esquerda.
+div	SIM
+span	Solto
+span	Freio
+span	Vento
+b	0,0 m/s
+dt	Alt
+small	m
+span	Vel. vertical
+span	Vert.
+small	m/s
+span	Vel. horizontal
+span	Horiz.
+p	Ar
+small	L
+li	Nível
+li	Zona
+span	Fase 01 · Rampa
+p	Sem vento. Solte, gire e desça devagar na zona.
+span	Espaço
+li	Solte do teto
+li	Gire 180°
+li	Freie no propulsor
+li	Pouse nivelado na zona
+p	Pouso seguro · até
+p	m/s · nível ±
+span	Nota
+h3	Pouso confirmado.
+p	Novo recorde
+span	Próxima fase
+span	Tentar de novo
+span	Postar no X
+span	Copiar resultado
+p	Simulação pausada
+span	Continuar
+p	ou aperte espaço
+kbd	W
+kbd	A
+kbd	D
+span	Soltar
+kbd	R
+span	Reiniciar
+kbd	P
+span	Pausa
+@aria-label	Reiniciar a fase
+@aria-label	Pausar
+@aria-label	Controles de toque
+@aria-label	Girar para a esquerda (segure)
+@aria-label	Propulsor (segure)
+@aria-label	Girar para a direita (segure)
+span	Rua.
+span	Pista.
+span	Ar.
+p	Três versões do mesmo carro. Uma é feita para a rua, outra para a pista e a terceira, segundo a Tesla, voa.
+p	Produção a partir de 2028, segundo Musk
+p	Sem preço oficial anunciado
+p	Escolha a versão
+p	Role para trocar
+span	Por reserva
+span	Performance
+span	Pronto para a rua · 2 lugares
+span	Edição limitada
+span	Thrust
+span	Pronto para a pista · 2 lugares
+span	Só por convite
+span	Rocket
+span	Pronto para o ar · 1 lugar
+@alt	O Roadster Performance branco visto pela frente, num estúdio escuro
+p	Versão 01 / 03
+p	Sucção multimodo · ativa
+span	Pronto para
+p	a rua.
+p	Feito para a rua. Asas ativas e ventiladores de sucção geram pressão aerodinâmica enorme até com o carro parado.
+dt	Lugares
+b	a rua
+dt	Aerodinâmica
+b	Ativa
+li	Aerodinâmica ativa
+li	Sucção multimodo com vedação contra o solo
+li	Pressão para baixo mesmo com velocidade zero
+p	Reserva
+b	US$ 5.000
+p	na hora, totalmente reembolsável, e
+b	US$ 45.000
+p	em até 10 dias.
+p	Abre tesla.com em nova aba
+@alt	A asa traseira do Roadster Thrust com a lanterna vermelha acesa e os quatro bocais dos propulsores
+p	Versão 02 / 03
+p	Asa traseira · 4 bocais
+p	a pista.
+p	Soma à sucção propulsores de gás frio na traseira. Segundo a Tesla, vai de 0 a 60 mph em menos de 1 segundo.
+b	a pista
+dt	0 a 60 mph
+span	menos de 1
+li	Propulsores de gás frio na traseira
+li	0 a 60 mph (≈ 97 km/h) em menos de 1 s
+p	Reserva de
+b	US$ 250.000
+p	, segundo o TechCrunch.
+@alt	O Roadster Rocket visto de trás e de baixo, no ar, com os jatos de gás frio levantando vapor
+p	Versão 03 / 03
+p	Não aprovado para vias públicas
+p	o ar.
+p	Propulsores em volta do carro: aceleração para frente e para cima e rotação lateral. Então, sim, ele voa.
+b	o ar
+dt	Vias públicas
+b	Não
+span	aprovado
+li	Propulsores em volta do carro
+li	Aceleração para frente e para cima
+li	Rotação lateral
+b	Só por convite.
+p	Não aprovado para vias públicas.
+span	Capacidades
+span	O que cada versão tem. A escolhida acende.
+span	Capacidade
+span	Sim
+span	Na traseira
+span	Em volta
+th	Aceleração para cima e rotação lateral
+th	Voo
+p	Selos, lugares, equipamentos e reserva da Performance: tesla.com/roadster e tesla.com/roadster/reserve. Na Thrust os propulsores de gás frio ficam na traseira; na Rocket, em volta do carro, com aceleração para frente e para cima e rotação lateral. Reserva da Thrust: TechCrunch, 15/10/2026. Página independente, sem vínculo com a Tesla.
+h2	Nove anos
+h2	até a rampa.
+p	Da surpresa no evento do Semi à rampa no Texas. Com alguns riscos no caminho.
+span	Marco
+span	Datas riscadas
+span	Nov
+time	Novembro de 2017
+h3	Surpresa no fim do Semi.
+p	O Roadster aparece sem aviso no fim do evento do caminhão Semi. Reserva de US$ 50.000; 1.000 unidades Founders Series a US$ 250.000.
+time	Fevereiro de 2018
+h3	Primeiro, o espaço.
+p	Um Falcon Heavy leva o Roadster original ao espaço, com o boneco Starman ao volante. Musk já fala num pacote SpaceX com uns 10 pequenos propulsores.
+h3	Adiado. Adiado. Adiado. Adiado.
+p	Quatro adiamentos em cinco anos. A data anda. O carro, não.
+time	Fim de 2025
+h3	Até o fim do ano.
+p	Musk diz que quer mostrar o carro até o fim de 2025.
+time	1º de abril de 2026
+h3	Nova data: 1º de abril.
+p	Anunciada na assembleia de acionistas. Justo no dia da mentira.
+time	1º de outubro de 2026
+h3	Adiado por mau tempo.
+p	Tudo pronto perto de Waco, Texas. Para um carro que voa, a previsão do tempo também conta.
+time	15 de outubro de 2026
+h3	A rampa.
+p	Numa área de testes da SpaceX perto de Waco, o Roadster sobe a rampa invertida, gira no ar e pousa com propulsores. Quase nove anos depois.
+p	· previsão
+h3	Produção.
+p	Início da produção a partir de 2028, segundo Musk. Por enquanto, sem risco nesta data.
+span	Role para avançar no tempo
+@alt	Piloto de traje espacial ao volante do novo Roadster, com a Terra ao fundo
+span	Foguete
+span	Fevereiro de 2018 · Falcon Heavy
+span	Outubro de 2026 · Roadster
+span	Em 2018, um Falcon Heavy levou o Roadster original ao espaço.
+span	Agora o foguete vai dentro: propulsores de gás frio ligados a 600 litros de ar comprimido.
+span	Fim da transmissão
+span	15.10.2026 · Waco, Texas
+span	Subiu a parede, andou no teto e pousou no vapor.
+span	Gravidade
+span	opcional.
+span	Ver a rampa de novo
+span	Rocket · voo
+figcaption	“Então, sim, ele voa.”
+span	conceito
+p	Uma apresentação independente do novo Roadster, feita com o que a Tesla mostrou em 15 de outubro de 2026.
+@aria-label	Seções da página
+p	Fontes
+a	tesla.com/roadster
+a	tesla.com/roadster/reserve
+span	TechCrunch
+span	CNN
+p	Aviso
+p	Página conceito independente, sem vínculo com a Tesla, Inc. Fotos e vídeos: Tesla, Inc. Especificações informadas pela Tesla na apresentação de 15 de outubro de 2026 e pela imprensa.
+span	o
+span	a
+span	d
+span	t
+span	e
+span	r
+p	© 2026 · Criada por
+a	Upward Academy
+p	Página conceito, não oficial
+a	Voltar ao topo
+@js	Fim do ano
+@js	Previsão
+@js	Rajadas empurram o carro e tentam girá-lo. Zona menor.
+@js	Atravesse o cânion e pouse do outro lado. Cada litro conta.
+@js	Passe a fase anterior para liberar
+@js	THREE.InterleavedBufferAttribute.clone(): Cloning an interleaved buffer attribute will de-interleave buffer data.
+@js	THREE.InterleavedBufferAttribute.toJSON(): Serializing an interleaved buffer attribute will de-interleave buffer data.
+@js	,"Role para trocar":
+@js	,"Role para acelerar":
+@js	,"Role · teste de teto":
+@js	,"O novo Roadster subiu uma rampa invertida, girou no ar e pousou com propulsores de gás frio. Sucção multimodo, 0 a 60 mph em menos de 1 segundo e três versões: Performance, Thrust e Rocket.":
+@js	,"Sobe a rampa, anda de cabeça para baixo e desce com propulsores. Uma apresentação do novo Roadster.":
+@js	,"O Roadster flutuando com propulsores de gás frio ao lado da rampa invertida":
+@js	,"Pular para o conteúdo":
+@js	,"Roadster, voltar ao início":
+@js	,Seções:
+@js	,"Seções da página":
+@js	,Sucção:
+@js	,Versões:
+@js	,"Reservar no site da Tesla":
+@js	,"Apresentado em 15.10.2026, perto de Waco, Texas. Produção a partir de 2028.":
+@js	,"tesla.com/roadster":
+@js	,"tesla.com/roadster/reserve":
+@js	,"Roadster · checagem pré-voo":
+@js	,"Sucção multimodo":
+@js	,"Propulsores a gás frio · 10/10":
+@js	,"Pronto para subir":
+@js	,"O Roadster sobe uma rampa que vira teto, gira no ar e pousa com propulsores":
+@js	,"10 propulsores · 600 L de ar":
+@js	,"3 versões":
+@js	,"Voa com":
+@js	,"O novo Roadster subiu uma rampa invertida, andou de cabeça para baixo e pousou com propulsores de gás frio, ao vivo, no Texas.":
+@js	,"Como isso é possível?":
+@js	,"Pilote você mesmo":
+@js	,"Solte o carro do topo da rampa e pouse com 600 L de ar.":
+@js	,"O novo Roadster sobe uma parede, anda de cabeça para baixo e desce com propulsores de gás frio. Role para ver a rampa.":
+@js	,"Role para subir":
+@js	,"Parado ao pé de uma rampa que começa no chão e termina virada para baixo.":
+@js	,"01 · Sucção ligada":
+@js	,"Ventiladores puxam o ar de baixo do carro. A pista fica vertical e ele continua subindo.":
+@js	,"02 · De cabeça para baixo":
+@js	,"No alto, a pista vira teto. A sucção segura o carro invertido, sem cair.":
+@js	,"Ele se solta, gira no ar e os jatos de gás frio controlam a descida.":
+@js	,"Rodas no chão, envolto em vapor. Foi assim, ao vivo, na apresentação.":
+@js	,"Perto de Waco, Texas":
+@js	,"Quase nove anos depois da primeira apresentação, ele voltou. Agora com ventiladores que o grudam no teto e propulsores de gás frio, com componentes da SpaceX.":
+@js	,"Números de foguete.":
+@js	,"Os números da apresentação, cada um com a fonte logo abaixo. Milhas e mph convertidas para quilômetros.":
+@js	,"CAM 02 · Vista de cima · 2× lento":
+@js	,"Jato de ar na largada":
+@js	,"Menos de 1 segundo":
+@js	,"Arrancada · versão Thrust":
+@js	,"De 0 a 97 km/h em menos de um segundo, com propulsores de gás frio na traseira.":
+@js	,"Velocidade máxima":
+@js	,"acima de":
+@js	,"Mais de 230 mph.":
+@js	,"Propulsores de gás frio":
+@js	,"Atuadores elétricos, ajustes em fração de segundo.":
+@js	,"Em tanques de fibra de carbono, como os da SpaceX. Recarregável.":
+@js	,"Início da produção":
+@js	,"1ª apresentação":
+@js	,Produção:
+@js	,"Segundo Musk. Preço ainda não anunciado.":
+@js	,"Frente do Roadster em estúdio: baixa, em cunha, faróis escondidos.":
+@js	,"CAM 03 · Frente · estúdio":
+@js	,"Além dos limites":
+@js	,"da física.":
+@js	,"Um sistema de ventiladores multimodo, com vedação contra o solo, puxa o ar de baixo do carro. A pressão para baixo é tanta que segura o Roadster de cabeça para baixo, mesmo parado.":
+@js	,"O Roadster de perfil, em estúdio, com um diagrama: setas de pressão sobre o carro, a área vedada embaixo dele e o ar sendo puxado para fora.":
+@js	,"Pressão parado":
+@js	,"Ventiladores elétricos e asas ativas geram pressão aerodinâmica enorme com velocidade zero.":
+@js	,"Vedação contra o solo":
+@js	,"O espaço sob o carro fica fechado. É de lá que os ventiladores puxam o ar.":
+@js	,"Ar para fora":
+@js	,"Os ventiladores tiram o ar de baixo do carro. A sucção é tanta que o segura de cabeça para baixo, mesmo parado.":
+@js	,"Pressão no zero.":
+@js	,"Num carro comum, a pressão aerodinâmica cresce com a velocidade: parado, ela não existe. Com os ventiladores, ela já está lá antes de o carro sair do lugar.":
+@js	,"Alta pressão":
+@js	,"Limite do pneu":
+@js	,"Pressão aerodinâmica conforme a velocidade":
+@js	Parado, e a pressão já encosta no limite do pneu. Quem faz isso são os ventiladores.
+@js	As asas ativas assumem aos poucos e os ventiladores aliviam. A soma fica colada no limite do pneu.
+@js	A partir daqui, as asas sozinhas já passam do limite de carga do pneu.
+@js	Baixo arrasto, parado: quase nenhuma pressão para baixo.
+@js	A pressão sobe devagar. O carro corta o ar com menos resistência.
+@js	Mesmo rápido, o baixo arrasto fica bem abaixo do limite do pneu.
+@js	Interativo · teste de teto
+@js	,"Sucção ligada. O carro está preso ao teto.":
+@js	,"Sucção desligada. Sem ela, o carro caiu do teto.":
+@js	,"Sucção religada. O carro voltou a ficar preso ao teto.":
+@js	,"Simulação ilustrativa. Andar de cabeça para baixo é coisa da versão Rocket.":
+@js	,"REC · CAM 05 · Teste de teto":
+@js	,"Vedação contra o teto":
+@js	,"Ar puxado para fora":
+@js	,"Pressão do ar empurra para cima":
+@js	,"Religar a sucção":
+@js	,"Raio-X do Roadster: roda de raios finos, estrutura, ventilador da sucção, jato de gás frio, tanques de ar e propulsor":
+@js	,"Seis cortes do filme oficial, do aro da roda ao jato do propulsor.":
+@js	,"Role devagar: cada peça aparece com o que ela faz.":
+@js	,"Role para escanear":
+@js	,"Raio-X · vista técnica":
+@js	,"Gás frio":
+@js	,"O que aparece em cada corte do raio-X":
+@js	,"As rodas de raios finos fazem parte do desenho Hidden Aero, com a aerodinâmica embutida na carroceria.":
+@js	,"Magnésio, titânio e carbono.":
+@js	,"O que a Tesla chama de controle de massa: magnésio, titânio e fibra de carbono, comandos manuais e banco em posição fixa.":
+@js	,"Controle de massa":
+@js	,"Scan 03 · Sucção":
+@js	,"A sucção multimodo veda contra o solo e puxa o ar de baixo do carro. Força suficiente para segurá-lo de cabeça para baixo, mesmo parado.":
+@js	,"Scan 04 · Gás frio":
+@js	,"Propulsor de gás frio: o empurrão vem do ar sob pressão saindo pelo bocal, sem combustão. É ele que move e estabiliza o carro no ar.":
+@js	,"Sem combustão":
+@js	,"600 litros de ar a bordo.":
+@js	,"Tanques COPV, vasos de pressão de fibra de carbono do mesmo tipo usado pela SpaceX, ocupam todo espaço vazio utilizável. O tanque é recarregável.":
+@js	,"Dez bocais, atuador elétrico.":
+@js	,"Atuadores totalmente elétricos fazem ajustes finos em fração de segundo e estabilizam o carro em voo.":
+@js	,"Versão Rocket":
+@js	,"Suspensão · estrutura":
+@js	,"Carro inteiro · de cima":
+@js	,"Jato · gás frio":
+@js	,"Chassi · vista de cima":
+@js	,"Pluma do propulsor":
+@js	,"O Roadster se solta do alto da rampa de cabeça para baixo, gira no ar com jatos de gás frio e desce até pousar na fumaça":
+@js	,"Já colocamos o Roadster num foguete.":
+@js	,elétricos:
+@js	,"CAM 02 · Rampa, de perto":
+@js	,"Nível ilustrativo":
+@js	,"A descida com os propulsores, passo a passo":
+@js	,"No alto da rampa, de cabeça para baixo. Os primeiros jatos já empurram.":
+@js	,"Ele se solta. Os jatos de gás frio giram o carro no ar.":
+@js	,"Atuadores elétricos corrigem em fração de segundo e seguram o carro nivelado.":
+@js	,"Jatos para baixo: a queda vira descida controlada, e o ar levanta uma nuvem.":
+@js	,"Rodas no chão, escondidas na nuvem que os próprios jatos levantaram.":
+@js	,"Console de voo":
+@js	,"Dez bocais. Você no comando.":
+@js	,"A planta do Roadster vista de cima, com os 10 propulsores de gás frio em volta. Role e veja cada comando acender os bocais que fariam o trabalho e gastar ar do reservatório.":
+@js	,"Voo só na versão Rocket · por convite":
+@js	,"Área de voo. Com o foco aqui: seta para cima sobe, seta para a direita avança, seta para a esquerda gira, espaço faz pairar e R recarrega o ar.":
+@js	,"Rocket · console de voo":
+@js	,espaço:
+@js	,"os 10, para baixo":
+@js	,Avançar:
+@js	,"Reservatório · 600 L de ar":
+@js	,"Nível do reservatório de ar (ilustrativo)":
+@js	,"Nível ilustrativo: o consumo não é dado da Tesla. O tanque é recarregável.":
+@js	,"Pronto. Em solo, reservatório cheio.":
+@js	,"Pouso. Rodas no chão.":
+@js	,"Reservatório vazio. Toque em Recarregar para voar de novo.":
+@js	,"Reservatório recarregado: 600 litros de ar comprimido, nível ilustrativo em 100%.":
+@js	,"Ano White · Gold Glazed · Titânio · Ano White · Gold Glazed · Titânio ·":
+@js	,"Estúdio · CAM 05":
+@js	,"Acabamento de foguete.":
+@js	,"Pintura de técnica aeroespacial, vidro com tom de viseira e detalhes em titânio. Passe pelo carro, capítulo por capítulo.":
+@js	,"Role para percorrer":
+@js	,"Capítulos do design":
+@js	,"O Roadster branco visto de frente, em três quartos, num estúdio escuro":
+@js	,"Liso de propósito.":
+@js	,"Faróis escondidos, aerodinâmica embutida na carroceria e rodas superleves de raios finos.":
+@js	,"O Roadster de perfil, pintura branca Ano White, em estúdio":
+@js	,"Proteção UV e criogênica, dissipação eletrostática e resistência à corrosão: a ideia que protege foguetes antes do lançamento.":
+@js	,"O Roadster de frente com as portas abertas para cima e o vidro dourado à mostra":
+@js	,"Gold Glazed + titânio":
+@js	,"Vidro de viseira.":
+@js	,"Fumê dourado que imita o revestimento de cobre das viseiras de traje espacial, com detalhes em titânio.":
+@js	,"A cabine branca com bancos de microcamurça cinza, o manche e a tela central":
+@js	,"Ultrawhite com microcamurça cinza, manche feito para o steer-by-wire, tela central e duas telas menores à frente.":
+@js	,"A suspensão com mola dourada ao lado do pneu, vista por dentro da carroceria":
+@js	,Suspensão:
+@js	,"Magnésio, titânio, carbono.":
+@js	,"Comandos manuais e banco em posição fixa. A Tesla chama isso de controle de massa.":
+@js	,"A asa traseira com a lanterna vermelha acesa de ponta a ponta e quatro bocais abaixo":
+@js	,"A lanterna corta a traseira de ponta a ponta, junto da asa e dos bocais.":
+@js	,"A traseira do Roadster em movimento, com a asa e a lanterna de ponta a ponta":
+@js	,"Segundo a Tesla, o desenho tem inspiração no avião SR-71 e no caça F-35.":
+@js	,"Técnica aeroespacial com proteção UV e criogênica, dissipação eletrostática e resistência à corrosão. A mesma ideia que protege foguetes antes do lançamento e na recuperação.":
+@js	,"Fumê dourado que imita o revestimento de cobre das viseiras de traje espacial.":
+@js	,Titânio:
+@js	,"Detalhes · Titânio":
+@js	,"Detalhes de acabamento em titânio. Com magnésio e fibra de carbono, entra no controle de massa do carro.":
+@js	,"Ir para um capítulo do design":
+@js	,"Três versões do mesmo carro. Uma é feita para a rua, outra para a pista e a terceira, segundo a Tesla, voa.":
+@js	,"Produção a partir de 2028, segundo Musk":
+@js	,"Sem preço oficial anunciado":
+@js	,"Escolha a versão":
+@js	,"para trocar":
+@js	,"Edição limitada":
+@js	,"Só por convite":
+@js	,"Só por convite.":
+@js	,"Pronto para a rua · 2 lugares":
+@js	,"Pronto para a pista · 2 lugares":
+@js	,"Pronto para o ar · 1 lugar":
+@js	,"O Roadster Performance branco visto pela frente, num estúdio escuro":
+@js	,"Versão 01 / 03":
+@js	,"Versão 02 / 03":
+@js	,"Versão 03 / 03":
+@js	,"Sucção multimodo · ativa":
+@js	,"Pronto para":
+@js	,"Feito para a rua. Asas ativas e ventiladores de sucção geram pressão aerodinâmica enorme até com o carro parado.":
+@js	,Aerodinâmica:
+@js	,"Aerodinâmica ativa":
+@js	,"Sucção multimodo com vedação contra o solo":
+@js	,"Pressão para baixo mesmo com velocidade zero":
+@js	,"na hora, totalmente reembolsável, e":
+@js	,"em até 10 dias.":
+@js	,"Abre tesla.com em nova aba":
+@js	,"A asa traseira do Roadster Thrust com a lanterna vermelha acesa e os quatro bocais dos propulsores":
+@js	,"Soma à sucção propulsores de gás frio na traseira. Segundo a Tesla, vai de 0 a 60 mph em menos de 1 segundo.":
+@js	,"menos de 1":
+@js	,"Propulsores de gás frio na traseira":
+@js	,"0 a 60 mph (≈ 97 km/h) em menos de 1 s":
+@js	,"Reserva de":
+@js	,"O Roadster Rocket visto de trás e de baixo, no ar, com os jatos de gás frio levantando vapor":
+@js	,"Não aprovado para vias públicas":
+@js	,"Não aprovado para vias públicas.":
+@js	,"Propulsores em volta do carro: aceleração para frente e para cima e rotação lateral. Então, sim, ele voa.":
+@js	,"Vias públicas":
+@js	,Não:
+@js	,"Propulsores em volta do carro":
+@js	,"Aceleração para frente e para cima":
+@js	,"Rotação lateral":
+@js	,"O que cada versão tem. A escolhida acende.":
+@js	,"Aceleração para cima e rotação lateral":
+@js	,História:
+@js	,"até a rampa.":
+@js	,"Da surpresa no evento do Semi à rampa no Texas. Com alguns riscos no caminho.":
+@js	,"Fim do ano":
+@js	,Previsão:
+@js	,"Novembro de 2017":
+@js	,"Surpresa no fim do Semi.":
+@js	,"Fevereiro de 2018":
+@js	,"Primeiro, o espaço.":
+@js	,"Um Falcon Heavy leva o Roadster original ao espaço, com o boneco Starman ao volante. Musk já fala num pacote SpaceX com uns 10 pequenos propulsores.":
+@js	,"Quatro adiamentos em cinco anos. A data anda. O carro, não.":
+@js	,"Fim de 2025":
+@js	,"Até o fim do ano.":
+@js	,"Musk diz que quer mostrar o carro até o fim de 2025.":
+@js	,"1º de abril de 2026":
+@js	,"Nova data: 1º de abril.":
+@js	,"Anunciada na assembleia de acionistas. Justo no dia da mentira.":
+@js	,"1º de outubro de 2026":
+@js	,"Tudo pronto perto de Waco, Texas. Para um carro que voa, a previsão do tempo também conta.":
+@js	,"15 de outubro de 2026":
+@js	,"Numa área de testes da SpaceX perto de Waco, o Roadster sobe a rampa invertida, gira no ar e pousa com propulsores. Quase nove anos depois.":
+@js	,"· previsão":
+@js	,"Produção.":
+@js	,"Início da produção a partir de 2028, segundo Musk. Por enquanto, sem risco nesta data.":
+@js	,"Role para avançar no tempo":
+@js	,"Piloto de traje espacial ao volante do novo Roadster, com a Terra ao fundo":
+@js	,"Fevereiro de 2018 · Falcon Heavy":
+@js	,"Outubro de 2026 · Roadster":
+@js	,"Em 2018, um Falcon Heavy levou o Roadster original ao espaço.":
+@js	,"Agora o foguete vai dentro: propulsores de gás frio ligados a 600 litros de ar comprimido.":
+@js	,"Fim da transmissão":
+@js	,"Thrust em edição limitada":
+@js	,"Rocket só por convite":
+@js	,"Ver a rampa de novo":
+@js	,"Performance por reserva · Thrust em edição limitada · Rocket só por convite":[
+@js	CAM 02 · Estúdio
+@js	],[/^Ir para (\d+), (.+)$/,
+@js	[modelo3d] 3D indisponível, fica a foto
+@js	Pouso. Rodas no chão.
+@js	Reservatório vazio. Toque em Recarregar para voar de novo.
+@js	Reservatório recarregado: 600 litros de ar comprimido, nível ilustrativo em 100%.
+@js	por-do-sol-desktop-D16rCZmx.mp4
+@js	por-do-sol-mobile-DVNJMTzl.mp4
+@js	por-do-sol-poster-desktop-Br2Tgqhi.jpg
+@js	por-do-sol-poster-mobile-C9fvMNVN.jpg
+@js	Suspensão · estrutura
+@js	Carro inteiro · de cima
+@js	Jato · gás frio
+@js	Chassi · vista de cima
+@js	Pluma do propulsor
+@js	Sucção desligada. Sem ela, o carro caiu do teto.
+@js	Sucção religada. O carro voltou a ficar preso ao teto.
+@js	[rampa] 3D indisponível, fica o card do vídeo
+@js	Tocou o chão sem desvirar. Gire 180° antes de frear.
+@js	Chegou torto. Nivele o carro antes do toque.
+@js	Chegou de lado rápido demais. Freie a velocidade horizontal antes do toque.
+@js	Os pneus sentiram. Segure o propulsor mais cedo e desça devagar.
+@js	Parou na rampa. A zona fica do outro lado: incline o carro para ela.
+@js	Pouso bom, lugar errado. Incline o carro para andar de lado.
+@js	O cânion venceu essa. Ganhe altura antes de atravessar.
+@js	Saiu da área de teste. Volte para perto da zona.
+@js	tente de novo
+@js	Não foi possível copiar. Selecione o texto e copie manualmente.
+@js	,"Simulador: o Roadster está preso de cabeça para baixo no teto da rampa invertida. A zona de pouso fica no chão, à esquerda.":
+@js	,"Agora é com você.":
+@js	,"No evento, ele se soltou do teto da rampa, girou no ar e desceu no vapor. Na versão Rocket, os propulsores de gás frio ficam em volta do carro. Agora quem pilota a descida é você.":
+@js	,"Simulador ilustrativo, com física simplificada. Nada aqui é dado oficial.":
+@js	,Nível:
+@js	,Espaço:
+@js	,"Solte do teto":
+@js	,"Pouso seguro · até":
+@js	,"m/s · nível ±":
+@js	,"Próxima fase":
+@js	,"Tentar de novo":
+@js	,"Simulação pausada":
+@js	,"ou aperte espaço":
+@js	,"Controles de toque":
+@js	,"Girar para a esquerda (segure)":
+@js	,"Girar para a direita (segure)":
+@js	,"Passe a fase anterior para liberar":
+@js	,"Simulador de pouso do Roadster":

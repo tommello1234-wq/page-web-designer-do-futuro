@@ -1,0 +1,212 @@
+title	Varela Advocacia · Direito empresarial, civil e de família em São Paulo
+@meta	Varela Advocacia: atuação empresarial, contratos, trabalhista, tributário, família e sucessões e imobiliário em São Paulo. Agende uma reunião com o escritório.
+@meta	Varela Advocacia · São Paulo
+@meta	Direito com técnica, ética e estratégia.
+a	Pular para o conteúdo
+@aria-label	Varela Advocacia, voltar ao início
+span	Varela
+span	Advocacia
+@aria-label	Principal
+span	Áreas
+span	Escritório
+span	Equipe
+span	Método
+span	Dúvidas
+span	Fale conosco
+span	Abrir menu
+@aria-label	Menu
+span	Fechar menu
+@aria-label	Menu principal
+p	Seg a sex, 9h–18h · Itaim Bibi, São Paulo
+span	Direito
+span	& Estratégia
+p	Advocacia empresarial, civil e de família em São Paulo. Técnica, sigilo e atenção a cada detalhe do seu caso.
+span	Agendar reunião
+span	Saiba mais
+h2	Pilares do escritório
+h3	Ética
+p	Atuação transparente, dentro das regras da advocacia, com informação clara em cada etapa.
+p	Seguimos o Código de Ética e Disciplina da OAB: nada de promessa de resultado, honorários definidos em contrato e registro por escrito de tudo o que for combinado.
+span	sobre ética
+h3	Estratégia
+p	Cada caso começa por um diagnóstico: riscos, caminhos possíveis e prazos realistas.
+p	Antes de agir, mapeamos documentos, prazos e alternativas, inclusive acordo e mediação, e apresentamos o plano por escrito para você decidir com clareza.
+span	sobre estratégia
+h3	Proximidade
+p	Sócios envolvidos do início ao fim, com retorno direto e linguagem simples.
+p	Você sabe quem cuida do seu caso: reuniões periódicas, relatórios objetivos e atendimento em português, inglês e espanhol.
+span	sobre proximidade
+h3	Sigilo
+p	Confidencialidade sobre documentos, informações e negociações.
+p	Termos de confidencialidade, acesso restrito aos documentos e canais seguros para troca de arquivos, em linha com o sigilo profissional e a LGPD.
+span	sobre sigilo
+dt	Anos de atuação
+dt	Áreas de atuação
+dt	Advogados
+dt	Idiomas
+span	Desde 2004 · São Paulo
+h2	Onde a técnica encontra a estratégia
+p	Fundado em 2004, em São Paulo, o escritório atua de forma consultiva e contenciosa para empresas e pessoas. Cada assunto é acompanhado de perto por um dos sócios, do primeiro contato à conclusão.
+p	Antes de agir, planejamos: entendemos o contexto, explicamos alternativas e riscos com clareza e só então definimos o caminho. O sigilo orienta cada etapa do trabalho.
+span	Conheça a equipe
+@alt	Advogada de casaco cinza descendo a escada de pedra de um fórum antigo, com corrimão de latão
+h2	Como podemos ajudar
+p	Atuação consultiva e contenciosa em seis áreas, para empresas e pessoas. Cada frente é acompanhada diretamente por um dos sócios.
+@alt	Advogada de terno claro parada no centro de um lobby corporativo escuro, com pessoas passando ao redor
+h3	Empresarial e Societário
+p	Estruturação de empresas, relação entre sócios e operações societárias, com atenção à governança e ao longo prazo.
+span	Explorar
+span	os serviços da área Empresarial e Societário
+@aria-label	Serviços da área Empresarial e Societário
+li	Constituição e reorganização societária
+li	Acordos de sócios e de quotistas
+li	M&A de pequeno e médio porte
+li	Governança corporativa
+li	Saída e retirada de sócios
+h3	Contratos
+p	Contratos claros e equilibrados, redigidos e negociados para prevenir conflitos e dar segurança à relação comercial.
+span	os serviços da área Contratos
+@aria-label	Serviços da área Contratos
+li	Elaboração e revisão de contratos
+li	Negociação entre as partes
+li	Contratos internacionais
+li	Disputas contratuais
+@alt	Mão assinando um contrato com caneta-tinteiro sobre mesa de nogueira, sob a luz de um abajur de latão
+h3	Trabalhista empresarial
+p	Orientação preventiva na gestão de pessoas e defesa técnica da empresa nas relações de trabalho.
+span	os serviços da área Trabalhista empresarial
+@aria-label	Serviços da área Trabalhista empresarial
+li	Consultoria preventiva
+li	Compliance trabalhista
+li	Defesa em reclamações trabalhistas
+li	Negociação coletiva com sindicatos
+h3	Tributário
+p	Leitura do custo tributário da operação e atuação nas discussões administrativas e judiciais com o Fisco.
+span	os serviços da área Tributário
+@aria-label	Serviços da área Tributário
+li	Planejamento tributário
+li	Contencioso administrativo e judicial
+li	Recuperação de créditos tributários
+li	Regimes especiais de tributação
+@alt	Escritório à noite com poltrona de couro vinho, mesa de trabalho e a cidade iluminada pela janela
+h3	Família e Sucessões
+p	Questões de família e patrimônio conduzidas com discrição, cuidado e planejamento entre gerações.
+span	os serviços da área Família e Sucessões
+@aria-label	Serviços da área Família e Sucessões
+li	Divórcio e partilha de bens
+li	Inventário e testamento
+li	Planejamento sucessório
+li	Holding familiar
+li	Acordos pré-nupciais
+h3	Imobiliário
+p	Segurança jurídica na compra, venda, locação e regularização de imóveis residenciais e comerciais.
+span	os serviços da área Imobiliário
+@aria-label	Serviços da área Imobiliário
+li	Compra e venda de imóveis
+li	Due diligence imobiliária
+li	Locação comercial
+li	Incorporação e regularização
+span	Sua questão não está aqui?
+p	Fale com o escritório para entender se podemos ajudar.
+h2	Como atuamos
+p	Quatro etapas claras, do primeiro contato ao acompanhamento do caso. Você sabe o que acontece em cada fase e quem responde por ela.
+span	Etapa 1:
+h3	Reunião inicial
+p	Escuta do caso e análise dos documentos, presencialmente ou por vídeo.
+span	Etapa 2:
+h3	Diagnóstico
+p	Riscos, caminhos possíveis e prazos, explicados em linguagem simples.
+span	Etapa 3:
+h3	Estratégia e proposta
+p	Plano de atuação e proposta de honorários por escrito, conforme a Tabela da OAB/SP, antes de qualquer contratação.
+span	Etapa 4:
+h3	Acompanhamento
+p	Relatórios periódicos, controle de prazos e retorno direto dos sócios.
+span	Primeiro passo
+p	A reunião inicial pode ser presencial, no Itaim Bibi, ou por vídeo.
+span	Agendar reunião inicial
+span	Sócios
+h2	Quem conduz o seu caso
+p	Cada caso tem um sócio responsável, que acompanha a equipe do início ao fim e responde diretamente a você.
+@alt	Retrato da Dra. Helena Varela
+p	Formada pela USP e especialista em Direito Empresarial. Fundou o escritório em 2004.
+h3	Dra. Helena Varela
+p	Sócia fundadora · Empresarial e Contratos
+span	OAB/SP 000.001
+p	Acompanha empresas na estruturação de contratos, sociedades e negociações.
+span	Trajetória
+span	de Helena Varela
+@alt	Retrato do Dr. Rafael Montenegro
+p	Mestre em Direito Tributário. Atua na prevenção de passivos fiscais e trabalhistas de empresas.
+h3	Dr. Rafael Montenegro
+p	Sócio · Tributário e Trabalhista empresarial
+span	OAB/SP 000.002
+p	Orienta empresas em questões tributárias e nas relações de trabalho.
+span	de Rafael Montenegro
+@alt	Retrato da Dra. Lívia Andrade
+p	Especialista em Família e Sucessões. Conduz inventários, planejamento sucessório e operações imobiliárias.
+h3	Dra. Lívia Andrade
+p	Sócia · Família, Sucessões e Imobiliário
+span	OAB/SP 000.003
+p	Atende famílias em divórcios, inventários e na compra e venda de imóveis.
+span	de Lívia Andrade
+span	Deslize
+p	Além dos sócios, uma equipe de
+strong	14 advogados
+p	e especialistas.
+span	Agendar com um sócio
+h2	Perguntas frequentes
+p	O que mais nos perguntam antes da primeira conversa. Se a sua dúvida não estiver aqui, fale diretamente com a equipe.
+@aria-label	Fale conosco pelo WhatsApp (abre em nova aba)
+span	Como funciona a primeira reunião?
+p	É uma conversa com hora marcada para entender a sua situação, os documentos disponíveis e o que você espera do escritório. Ao final, explicamos os caminhos possíveis e, se fizer sentido seguir juntos, enviamos uma proposta de trabalho por escrito.
+span	Vocês atendem online?
+p	Sim. As reuniões podem ser presenciais, no Itaim Bibi, ou por videoconferência. A consultoria atende clientes de todo o Brasil; a atuação em processos segue as regras de competência de cada caso.
+span	Como são definidos os honorários?
+p	De acordo com a complexidade do caso, respeitando a Tabela de Honorários da OAB/SP. A proposta é apresentada por escrito antes de qualquer contratação.
+span	Atendem empresas e pessoas físicas?
+p	Sim. Para empresas, cuidamos de contratos, societário e da rotina tributária e trabalhista. Para pessoas físicas, atuamos em família, sucessões, questões imobiliárias e contratos.
+span	O que levar para a reunião?
+p	Um documento de identificação e o que tiver relação com o assunto: contratos, notificações, e-mails, certidões ou o número de processos em andamento. Se faltar algo, indicamos depois da conversa o que providenciar.
+span	As informações do meu caso ficam em sigilo?
+p	Sim. Tudo o que você compartilha com o escritório é protegido pelo sigilo profissional, previsto no art. 35 e seguintes do Código de Ética e Disciplina da OAB, inclusive nas conversas iniciais.
+span	Contato
+h2	Vamos conversar
+p	Reuniões com hora marcada, no escritório do Itaim Bibi ou por videoconferência. Conte brevemente o assunto e a equipe retorna para combinar o melhor horário.
+@alt	Sala de reuniões escura ao entardecer, com mesa de pedra e a cidade vista pela janela
+span	Sala de reuniões · Itaim Bibi
+h3	Endereço
+span	Rua Exemplo, 000 · 12º andar ·
+span	Itaim Bibi · São Paulo – SP
+span	Como chegar
+span	(abre o mapa em nova aba)
+h3	Horário
+span	Fechado agora
+p	Segunda a sexta,
+span	9h às 18h
+p	Horário de Brasília. Reuniões presenciais ou por videoconferência.
+span	WhatsApp
+span	(WhatsApp, abre em nova aba)
+span	E-mail
+a	contato@varela.adv.br
+@aria-label	Agendar reunião pelo WhatsApp (abre em nova aba)
+@aria-label	Rodapé
+span	Voltar ao topo
+p	Varela Advocacia · Sociedade de Advogados · OAB/SP nº 00.000
+p	Conteúdo informativo, em conformidade com o Código de Ética e Disciplina da OAB e o Provimento nº 205/2021.
+p	Imagens ilustrativas. Página de demonstração com dados de exemplo.
+p	© 2026 Varela Advocacia
+span	V
+span	A
+span	R
+span	E
+span	L
+@js	Olá! Vim pelo site da Varela Advocacia e gostaria de agendar uma reunião.
+@js	Olá! Vim pelo site da Varela Advocacia e gostaria de falar com o escritório.
+@js	Olá! Vim pelo site e gostaria de entender como o escritório pode me orientar.
+@js	Olá! Vim pelo site e gostaria de agendar uma reunião com a equipe.
+@js	Olá! Vim pelo site e gostaria de falar sobre uma questão jurídica.
+@js	Olá! Vim pelo site e gostaria de agendar a reunião inicial.
+@js	Olá! Vim pelo site e gostaria de agendar uma reunião com um dos sócios.
+@js	Olá! Vim pelo site e tenho uma dúvida sobre o atendimento do escritório.
+@js	.eq-mais
